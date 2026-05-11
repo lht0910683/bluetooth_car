@@ -1,0 +1,23 @@
+name: bluetooth_car_app
+description: A new Flutter project for Bluetooth Car Control.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 蓝牙核心库
+  flutter_blue_plus: ^1.31.8
+  # 权限请求库（蓝牙需要定位和蓝牙权限）
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
